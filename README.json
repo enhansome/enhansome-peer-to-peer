@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-29T06:55:56Z",
-            "open_issues": 88,
+            "open_issues": 90,
             "owner": "webtorrent",
             "repo": "webtorrent",
-            "stars": 31484,
+            "stars": 31485,
             "topics": [
               "bittorrent",
               "browser",
@@ -80,7 +80,7 @@
             "open_issues": 140,
             "owner": "mafintosh",
             "repo": "peerflix",
-            "stars": 6269,
+            "stars": 6270,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -129,7 +129,7 @@
             "open_issues": 80,
             "owner": "butterproject",
             "repo": "butter-desktop",
-            "stars": 4252,
+            "stars": 4251,
             "topics": [
               "streaming",
               "torrents",
@@ -273,7 +273,7 @@
             "open_issues": 18,
             "owner": "webtorrent",
             "repo": "bittorrent-tracker",
-            "stars": 1941,
+            "stars": 1939,
             "topics": [
               "bittorrent",
               "bittorrent-tracker",
@@ -411,7 +411,7 @@
             "open_issues": 10,
             "owner": "mafintosh",
             "repo": "torrent-mount",
-            "stars": 1410,
+            "stars": 1409,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -428,11 +428,11 @@
             "id": 53643073,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:03:37Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-01T03:21:54Z",
+            "open_issues": 19,
             "owner": "webtorrent",
             "repo": "webtorrent-cli",
-            "stars": 1393,
+            "stars": 1394,
             "topics": [
               "bittorrent",
               "cli",
@@ -1255,7 +1255,7 @@
             "id": 75411113,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T20:45:03Z",
+            "last_commit": "2026-12-01T15:27:18Z",
             "open_issues": 10,
             "owner": "holepunchto",
             "repo": "dht-rpc",
@@ -3672,7 +3672,7 @@
             "open_issues": 317,
             "owner": "coturn",
             "repo": "coturn",
-            "stars": 14604,
+            "stars": 14608,
             "topics": [
               "networking",
               "server",
@@ -3697,7 +3697,7 @@
             "open_issues": 206,
             "owner": "peers",
             "repo": "peerjs",
-            "stars": 13526,
+            "stars": 13528,
             "topics": [
               "browser",
               "dataconnection",
@@ -3803,10 +3803,10 @@
             "language": "C++",
             "license": "MPL-2.0",
             "last_commit": "2026-11-29T11:59:34Z",
-            "open_issues": 161,
+            "open_issues": 162,
             "owner": "paullouisageneau",
             "repo": "libdatachannel",
-            "stars": 2799,
+            "stars": 2802,
             "topics": [
               "c-plus-plus",
               "cpp",
@@ -4089,11 +4089,11 @@
             "id": 35015575,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T19:09:45Z",
+            "last_commit": "2026-12-01T17:34:16Z",
             "open_issues": 82,
             "owner": "webtorrent",
             "repo": "webtorrent-desktop",
-            "stars": 10154,
+            "stars": 10157,
             "topics": [
               "bittorrent",
               "electron",
@@ -4635,7 +4635,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:21:25.313Z",
+    "last_updated": "2026-12-02T05:43:39.456Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of peer-to-peer resources.",
