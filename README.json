@@ -15,11 +15,11 @@
             "id": 13584262,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T06:55:56Z",
+            "last_commit": "2026-12-02T07:45:55Z",
             "open_issues": 90,
             "owner": "webtorrent",
             "repo": "webtorrent",
-            "stars": 31485,
+            "stars": 31486,
             "topics": [
               "bittorrent",
               "browser",
@@ -101,7 +101,7 @@
             "open_issues": 44,
             "owner": "peers",
             "repo": "peerjs-server",
-            "stars": 4700,
+            "stars": 4699,
             "topics": [
               "nodejs",
               "peerjs",
@@ -154,7 +154,7 @@
             "open_issues": 37,
             "owner": "max-mapper",
             "repo": "screencat",
-            "stars": 2990,
+            "stars": 2988,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -175,7 +175,7 @@
             "open_issues": 111,
             "owner": "node-webrtc",
             "repo": "node-webrtc",
-            "stars": 2801,
+            "stars": 2799,
             "topics": [
               "bindings",
               "n-api",
@@ -231,7 +231,7 @@
             "open_issues": 28,
             "owner": "holepunchto",
             "repo": "hyperdrive",
-            "stars": 2032,
+            "stars": 2031,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -273,7 +273,7 @@
             "open_issues": 18,
             "owner": "webtorrent",
             "repo": "bittorrent-tracker",
-            "stars": 1939,
+            "stars": 1940,
             "topics": [
               "bittorrent",
               "bittorrent-tracker",
@@ -479,7 +479,7 @@
             "id": 14274230,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T09:50:01Z",
+            "last_commit": "2026-12-02T07:46:35Z",
             "open_issues": 26,
             "owner": "webtorrent",
             "repo": "bittorrent-dht",
@@ -709,7 +709,7 @@
             "open_issues": 20,
             "owner": "mafintosh",
             "repo": "multicast-dns",
-            "stars": 531,
+            "stars": 532,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -747,7 +747,7 @@
             "id": 17127972,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T09:50:36Z",
+            "last_commit": "2026-12-02T07:46:28Z",
             "open_issues": 19,
             "owner": "webtorrent",
             "repo": "parse-torrent",
@@ -802,7 +802,7 @@
             "open_issues": 37,
             "owner": "mappum",
             "repo": "webcoin",
-            "stars": 409,
+            "stars": 408,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -861,7 +861,7 @@
             "id": 14274070,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T20:00:20Z",
+            "last_commit": "2026-12-02T07:44:27Z",
             "open_issues": 10,
             "owner": "webtorrent",
             "repo": "bittorrent-protocol",
@@ -891,7 +891,7 @@
             "id": 20014609,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T20:14:04Z",
+            "last_commit": "2026-12-02T07:43:52Z",
             "open_issues": 12,
             "owner": "webtorrent",
             "repo": "create-torrent",
@@ -975,7 +975,7 @@
             "open_issues": 15,
             "owner": "mappum",
             "repo": "electron-webrtc",
-            "stars": 314,
+            "stars": 313,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -1046,7 +1046,7 @@
             "open_issues": 9,
             "owner": "DamonOehlman",
             "repo": "freeice",
-            "stars": 289,
+            "stars": 288,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -1147,7 +1147,7 @@
             "id": 13917211,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T09:46:39Z",
+            "last_commit": "2026-12-02T07:47:53Z",
             "open_issues": 9,
             "owner": "webtorrent",
             "repo": "magnet-uri",
@@ -1221,7 +1221,7 @@
             "id": 23037077,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T20:13:34Z",
+            "last_commit": "2026-12-02T07:47:37Z",
             "open_issues": 8,
             "owner": "webtorrent",
             "repo": "torrent-discovery",
@@ -1255,8 +1255,8 @@
             "id": 75411113,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T15:27:18Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-02T14:58:28Z",
+            "open_issues": 9,
             "owner": "holepunchto",
             "repo": "dht-rpc",
             "stars": 215,
@@ -1276,7 +1276,7 @@
             "id": 2192549,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-19T22:39:49Z",
+            "last_commit": "2026-12-03T09:53:47Z",
             "open_issues": 0,
             "owner": "fent",
             "repo": "node-torrent",
@@ -2399,36 +2399,6 @@
         },
         {
           "node_type": "item",
-          "title": "hyperhealth",
-          "description": "Monitor the health of a hyperdrive or dat, including peer count and peer mirror percentages.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Monitor the health of a hyperfeed (hypercore or hyperdrive), including peer count and peer mirror percentages.",
-            "homepage": null,
-            "id": 77004887,
-            "language": "JavaScript",
-            "license": null,
-            "last_commit": "2019-06-12T20:23:02Z",
-            "open_issues": 2,
-            "owner": "okdistribute",
-            "repo": "hyperhealth",
-            "stars": 39,
-            "topics": [
-              "dat",
-              "health",
-              "hyperdrive",
-              "monitoring",
-              "network",
-              "peer",
-              "stats",
-              "swarm"
-            ]
-          },
-          "first_seen": "2026-08-28T20:11:18.138Z"
-        },
-        {
-          "node_type": "item",
           "title": "rtc-signaller",
           "description": "transport agnostic signalling for WebRTC",
           "children": [],
@@ -2445,6 +2415,36 @@
             "repo": "rtc-signaller",
             "stars": 38,
             "topics": []
+          },
+          "first_seen": "2026-08-28T20:11:18.138Z"
+        },
+        {
+          "node_type": "item",
+          "title": "hyperhealth",
+          "description": "Monitor the health of a hyperdrive or dat, including peer count and peer mirror percentages.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Monitor the health of a hyperfeed (hypercore or hyperdrive), including peer count and peer mirror percentages.",
+            "homepage": null,
+            "id": 77004887,
+            "language": "JavaScript",
+            "license": null,
+            "last_commit": "2019-06-12T20:23:02Z",
+            "open_issues": 2,
+            "owner": "okdistribute",
+            "repo": "hyperhealth",
+            "stars": 38,
+            "topics": [
+              "dat",
+              "health",
+              "hyperdrive",
+              "monitoring",
+              "network",
+              "peer",
+              "stats",
+              "swarm"
+            ]
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
         },
@@ -2670,27 +2670,6 @@
         },
         {
           "node_type": "item",
-          "title": "hyperdrive-archive-stream",
-          "description": "Join the p2p swarm for a given hyperdrive archive.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Join the p2p swarm for a given hyperdrive archive.",
-            "homepage": null,
-            "id": 59517737,
-            "language": "JavaScript",
-            "license": null,
-            "last_commit": "2016-11-28T21:14:25Z",
-            "open_issues": 2,
-            "owner": "okdistribute",
-            "repo": "hyperdrive-archive-swarm",
-            "stars": 26,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:11:18.138Z"
-        },
-        {
-          "node_type": "item",
           "title": "k-rpc-socket",
           "description": "Low level implementation of the k-rpc network layer that the BitTorrent DHT uses",
           "children": [],
@@ -2705,6 +2684,27 @@
             "open_issues": 3,
             "owner": "mafintosh",
             "repo": "k-rpc-socket",
+            "stars": 25,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:11:18.138Z"
+        },
+        {
+          "node_type": "item",
+          "title": "hyperdrive-archive-stream",
+          "description": "Join the p2p swarm for a given hyperdrive archive.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Join the p2p swarm for a given hyperdrive archive.",
+            "homepage": null,
+            "id": 59517737,
+            "language": "JavaScript",
+            "license": null,
+            "last_commit": "2016-11-28T21:14:25Z",
+            "open_issues": 2,
+            "owner": "okdistribute",
+            "repo": "hyperdrive-archive-swarm",
             "stars": 25,
             "topics": []
           },
@@ -3641,7 +3641,7 @@
             "open_issues": 8,
             "owner": "ipfs",
             "repo": "ipfs",
-            "stars": 23055,
+            "stars": 23053,
             "topics": [
               "ipfs",
               "ipfs-protocol",
@@ -3669,10 +3669,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-30T05:31:58Z",
-            "open_issues": 317,
+            "open_issues": 318,
             "owner": "coturn",
             "repo": "coturn",
-            "stars": 14608,
+            "stars": 14609,
             "topics": [
               "networking",
               "server",
@@ -3726,7 +3726,7 @@
             "open_issues": 106,
             "owner": "dat-ecosystem",
             "repo": "dat",
-            "stars": 8215,
+            "stars": 8214,
             "topics": [
               "command-line",
               "dat",
@@ -3752,7 +3752,7 @@
             "open_issues": 208,
             "owner": "simplewebrtc",
             "repo": "SimpleWebRTC",
-            "stars": 4679,
+            "stars": 4678,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -3802,7 +3802,7 @@
             "id": 199076632,
             "language": "C++",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-29T11:59:34Z",
+            "last_commit": "2026-12-02T09:55:20Z",
             "open_issues": 162,
             "owner": "paullouisageneau",
             "repo": "libdatachannel",
@@ -3866,7 +3866,7 @@
             "open_issues": 92,
             "owner": "ipfs",
             "repo": "specs",
-            "stars": 1244,
+            "stars": 1243,
             "topics": [
               "ipfs",
               "p2p",
@@ -4089,11 +4089,11 @@
             "id": 35015575,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T17:34:16Z",
+            "last_commit": "2026-12-02T17:33:56Z",
             "open_issues": 82,
             "owner": "webtorrent",
             "repo": "webtorrent-desktop",
-            "stars": 10157,
+            "stars": 10156,
             "topics": [
               "bittorrent",
               "electron",
@@ -4158,7 +4158,7 @@
             "open_issues": 0,
             "owner": "ssbc",
             "repo": "patchwork",
-            "stars": 3566,
+            "stars": 3565,
             "topics": [
               "decentralized",
               "decentralized-messaging",
@@ -4196,7 +4196,7 @@
             "open_issues": 53,
             "owner": "moose-team",
             "repo": "friends",
-            "stars": 3153,
+            "stars": 3152,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -4409,7 +4409,7 @@
             "open_issues": 48,
             "owner": "cjb",
             "repo": "GitTorrent",
-            "stars": 4760,
+            "stars": 4759,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:18.138Z"
@@ -4635,7 +4635,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:43:39.456Z",
+    "last_updated": "2026-12-03T10:10:41.901Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of peer-to-peer resources.",

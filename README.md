@@ -4,17 +4,17 @@
 
 ## Modules
 
-* [webtorrent](https://github.com/feross/webtorrent) ⭐ 31,485 | 🐛 90 | 🌐 JavaScript | 📅 2026-11-29: streaming torrent client for node and the browser
+* [webtorrent](https://github.com/feross/webtorrent) ⭐ 31,486 | 🐛 90 | 🌐 JavaScript | 📅 2026-12-02: streaming torrent client for node and the browser
 * [simple-peer](https://github.com/feross/simple-peer) ⭐ 7,794 | 🐛 128 | 🌐 JavaScript | 📅 2024-06-26: Simple WebRTC video/voice and data channels
 * [peerflix](https://github.com/mafintosh/peerflix) ⭐ 6,270 | 🐛 140 | 🌐 JavaScript | 📅 2022-06-19: streaming torrent client for NodeJS
-* [peer](https://github.com/peers/peerjs-server) ⭐ 4,700 | 🐛 44 | 🌐 TypeScript | 📅 2026-02-27: peerjs server
+* [peer](https://github.com/peers/peerjs-server) ⭐ 4,699 | 🐛 44 | 🌐 TypeScript | 📅 2026-02-27: peerjs server
 * [butter](https://github.com/butterproject/butter-desktop) ⭐ 4,251 | 🐛 80 | 🌐 JavaScript | 📅 2020-11-01: free parts of popcorn time
-* [screencat](https://github.com/maxogden/screencat) ⭐ 2,990 | 🐛 37 | 🌐 CSS | 📅 2016-02-18: WebRTC screensharing
-* [wrtc](https://github.com/js-platform/node-webrtc) ⭐ 2,801 | 🐛 111 | 🌐 C++ | 📅 2026-03-26: native module for NodeJS
+* [screencat](https://github.com/maxogden/screencat) ⭐ 2,988 | 🐛 37 | 🌐 CSS | 📅 2016-02-18: WebRTC screensharing
+* [wrtc](https://github.com/js-platform/node-webrtc) ⭐ 2,799 | 🐛 111 | 🌐 C++ | 📅 2026-03-26: native module for NodeJS
 * [SIP.js](https://github.com/onsip/SIP.js) ⭐ 2,110 | 🐛 99 | 🌐 TypeScript | 📅 2026-06-15: A simple, intuitive, and powerful JavaScript signaling library
-* [hyperdrive](https://github.com/mafintosh/hyperdrive) ⭐ 2,032 | 🐛 28 | 🌐 JavaScript | 📅 2026-09-17: A file sharing network based on rabin file chunking and append only feeds of data verified by merkle trees.
+* [hyperdrive](https://github.com/mafintosh/hyperdrive) ⭐ 2,031 | 🐛 28 | 🌐 JavaScript | 📅 2026-09-17: A file sharing network based on rabin file chunking and append only feeds of data verified by merkle trees.
 * [torrent-stream](https://github.com/mafintosh/torrent-stream) ⭐ 1,971 | 🐛 90 | 🌐 JavaScript | 📅 2020-12-04: streaming torrent engine used by peerflix
-* [bittorrent-tracker](https://github.com/feross/bittorrent-tracker) ⭐ 1,939 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-20: BitTorrent tracker for client and server
+* [bittorrent-tracker](https://github.com/feross/bittorrent-tracker) ⭐ 1,940 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-20: BitTorrent tracker for client and server
 * [nile.js](https://github.com/gitsummore/nile.js) ⚠️ Archived: Scalable peer to peer live video streaming built on torrents and webRTC
 * [anonymous-networks](https://github.com/haadcode/anonymous-networks) ⚠️ Archived: distributed, p2p chat app using IPFS
 * [orbit](https://github.com/haadcode/orbit) ⚠️ Archived: Distributed peer-to-peer chat application on IPFS
@@ -22,7 +22,7 @@
 * [torrent-mount](https://github.com/mafintosh/torrent-mount) ⭐ 1,409 | 🐛 10 | 🌐 JavaScript | 📅 2015-03-29: Mount a torrent or magnet link as a filesystem
 * [webtorrent-cli](https://github.com/feross/webtorrent-cli) ⭐ 1,394 | 🐛 19 | 🌐 JavaScript | 📅 2026-12-01: WebTorrent, the streaming torrent client. For the command line.
 * [scuttlebutt](https://github.com/dominictarr/scuttlebutt) ⭐ 1,316 | 🐛 19 | 🌐 JavaScript | 📅 2017-04-12: real-time replication
-* [bittorrent-dht](https://github.com/feross/bittorrent-dht) ⭐ 1,280 | 🐛 26 | 🌐 JavaScript | 📅 2026-11-20: BitTorrent DHT implementation
+* [bittorrent-dht](https://github.com/feross/bittorrent-dht) ⭐ 1,280 | 🐛 26 | 🌐 JavaScript | 📅 2026-12-02: BitTorrent DHT implementation
 * [secure-scuttlebutt](https://github.com/ssbc/secure-scuttlebutt) ⭐ 1,166 | 🐛 14 | 🌐 JavaScript | 📅 2024-07-13: secure database with replication
 * [socket.io-p2p](https://github.com/socketio/socket.io-p2p) ⭐ 1,035 | 🐛 46 | 🌐 JavaScript | 📅 2020-10-03: signalling server and client library
 * [viraljs](https://github.com/PixelsCommander/ViralJS) ⭐ 956 | 🐛 5 | 🌐 JavaScript | 📅 2016-08-10: p2p distribution of apps
@@ -32,31 +32,31 @@
 * [signalhub](https://github.com/mafintosh/signalhub) ⭐ 672 | 🐛 17 | 🌐 JavaScript | 📅 2024-02-19: simple signalling server
 * [rtc-everywhere](https://github.com/contra/rtc-everywhere) ⭐ 653 | 🐛 6 | 🌐 JavaScript | 📅 2018-04-09: cross-everything WebRTC mega-project
 * [torrent](https://github.com/maxogden/torrent) ⭐ 630 | 🐛 17 | 🌐 JavaScript | 📅 2023-10-04: download torrents with NodeJS from the CLI
-* [multicast-dns](https://github.com/mafintosh/multicast-dns) ⭐ 531 | 🐛 20 | 🌐 JavaScript | 📅 2024-06-14: multicast-dns in JS
+* [multicast-dns](https://github.com/mafintosh/multicast-dns) ⭐ 532 | 🐛 20 | 🌐 JavaScript | 📅 2024-06-14: multicast-dns in JS
 * [hyperlog](https://github.com/mafintosh/hyperlog) ⭐ 468 | 🐛 11 | 🌐 JavaScript | 📅 2017-01-24: Merkle DAG that replicates based on scuttlebutt logs and causal linking
-* [parse-torrent](https://github.com/feross/parse-torrent) ⭐ 465 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-20: parse a torrent identifier
+* [parse-torrent](https://github.com/feross/parse-torrent) ⭐ 465 | 🐛 19 | 🌐 JavaScript | 📅 2026-12-02: parse a torrent identifier
 * [webcat](https://github.com/mafintosh/webcat) ⭐ 451 | 🐛 10 | 🌐 JavaScript | 📅 2020-07-28: P2P pipe using WebRTC, Github keys for auth, and signalhub for discovery
-* [webcoin](https://github.com/mappum/webcoin) ⭐ 409 | 🐛 37 | 🌐 JavaScript | 📅 2022-02-11: SPV Bitcoin client for Node.js and the browser
+* [webcoin](https://github.com/mappum/webcoin) ⭐ 408 | 🐛 37 | 🌐 JavaScript | 📅 2022-02-11: SPV Bitcoin client for Node.js and the browser
 * [webrtc-swarm](https://github.com/mafintosh/webrtc-swarm) ⭐ 377 | 🐛 15 | 🌐 JavaScript | 📅 2020-11-06: create a swarm of P2P connections using WebRTC and a signalhub
 * [discovery-swarm](https://github.com/mafintosh/discovery-swarm) ⭐ 370 | 🐛 29 | 🌐 JavaScript | 📅 2020-08-02: A network swarm that uses discovery-channel to find peers
-* [bittorrent-protocol](https://github.com/feross/bittorrent-protocol) ⭐ 360 | 🐛 10 | 🌐 JavaScript | 📅 2026-11-20: BitTorrent peer wire protocol
-* [create-torrent](https://github.com/feross/create-torrent) ⭐ 356 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-20: Create torrent files
+* [bittorrent-protocol](https://github.com/feross/bittorrent-protocol) ⭐ 360 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-02: BitTorrent peer wire protocol
+* [create-torrent](https://github.com/feross/create-torrent) ⭐ 356 | 🐛 12 | 🌐 JavaScript | 📅 2026-12-02: Create torrent files
 * [peertransfer](https://github.com/pguth/peertransfer) ⭐ 332 | 🐛 2 | 🌐 CSS | 📅 2024-04-26: sends files p2p securely in the browser
 * [torrent-docker](https://github.com/mafintosh/torrent-docker) ⭐ 318 | 🐛 2 | 🌐 JavaScript | 📅 2015-10-07: realtime boot of remote docker images using bittorrent
-* [electron-webrtc](https://github.com/mappum/electron-webrtc) ⭐ 314 | 🐛 15 | 🌐 JavaScript | 📅 2018-02-20: Use WebRTC in Node.js via a hidden Electron process
+* [electron-webrtc](https://github.com/mappum/electron-webrtc) ⭐ 313 | 🐛 15 | 🌐 JavaScript | 📅 2018-02-20: Use WebRTC in Node.js via a hidden Electron process
 * [merkle-patricia-tree](https://github.com/ethereumjs/merkle-patricia-tree) ⚠️ Archived: as documented by Ethereum
 * [discovery-channel](https://github.com/maxogden/discovery-channel) ⚠️ Archived: search for a key across multiple discovery networks
-* [freeice](https://github.com/DamonOehlman/freeice) ⭐ 289 | 🐛 9 | 🌐 Rust | 📅 2026-10-25: Get free, randomized STUN and TURN servers for your WebRTC application
+* [freeice](https://github.com/DamonOehlman/freeice) ⭐ 288 | 🐛 9 | 🌐 Rust | 📅 2026-10-25: Get free, randomized STUN and TURN servers for your WebRTC application
 * [rtc](https://github.com/rtc-io/rtc) ⭐ 264 | 🐛 13 | 🌐 JavaScript | 📅 2017-09-12: WebRTC suite
 * [ipscend](https://github.com/diasdavid/ipscend) ⚠️ Archived: deploy and host web apps on IPFS
 * [polo](https://github.com/mafintosh/polo) ⭐ 245 | 🐛 7 | 🌐 JavaScript | 📅 2015-03-30: zero configuration service discovery
 * [kadoh](https://github.com/jinroh/kadoh) ⭐ 241 | 🐛 20 | 🌐 JavaScript | 📅 2013-12-08: kademlia over HTTP
-* [magnet-uri](https://github.com/feross/magnet-uri) ⭐ 238 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-20: parse a magnet URI
+* [magnet-uri](https://github.com/feross/magnet-uri) ⭐ 238 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-02: parse a magnet URI
 * [osm-p2p-db](https://github.com/substack/osm-p2p-db) ⭐ 235 | 🐛 24 | 🌐 JavaScript | 📅 2018-08-15: p2p database for open street map data
 * [nuTorrent](https://github.com/LeeChSien/nuTorrent) ⭐ 232 | 🐛 3 | 🌐 JavaScript | 📅 2015-11-20: A Pure Javascript BitTorrent Client
-* [torrent-discovery](https://github.com/feross/torrent-discovery) ⭐ 229 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-20: Discover BitTorrent and WebTorrent peers
-* [dht-rpc](https://github.com/mafintosh/dht-rpc) ⭐ 215 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-01: Make RPC calls over a Kademlia based DHT.
-* [node-torrent](https://github.com/fent/node-torrent) ⭐ 197 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19: torrent reader, write, and hash checker
+* [torrent-discovery](https://github.com/feross/torrent-discovery) ⭐ 229 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-02: Discover BitTorrent and WebTorrent peers
+* [dht-rpc](https://github.com/mafintosh/dht-rpc) ⭐ 215 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-02: Make RPC calls over a Kademlia based DHT.
+* [node-torrent](https://github.com/fent/node-torrent) ⭐ 197 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-03: torrent reader, write, and hash checker
 * [peerweb.js](https://github.com/retrohacker/peerweb.js) ⭐ 197 | 🐛 2 | 🌐 JavaScript | 📅 2018-02-05: A client side library for fetching and rendering a static website from a torrent
 * [dns-discovery](https://github.com/mafintosh/dns-discovery) ⭐ 194 | 🐛 12 | 🌐 JavaScript | 📅 2022-03-14: Discovery peers in a distributed system using regular dns and multicast dns.
 * [rtc-quickconnect](https://github.com/rtc-io/rtc-quickconnect) ⭐ 184 | 🐛 28 | 🌐 JavaScript | 📅 2023-03-04: high-level wrapper for creating WebRTC apps
@@ -107,8 +107,8 @@
 * [js-gossip-cyclon](https://github.com/nicola/js-gossip-cyclon) ⭐ 46 | 🐛 3 | 🌐 JavaScript | 📅 2016-05-17: Cyclon Gossip: (P2P membership management) in Javascript
 * [rtc-data-stream](https://github.com/kumavis/rtc-data-stream) ⭐ 43 | 🐛 7 | 🌐 JavaScript | 📅 2017-09-08: convert a WebRTC data channel into a stream
 * [peervisionary](https://github.com/mafintosh/peervisionary) ⭐ 41 | 🐛 0 | 🌐 JavaScript | 📅 2015-09-27: CLI combining airswarm and peervision
-* [hyperhealth](https://github.com/karissa/hyperhealth) ⭐ 39 | 🐛 2 | 🌐 JavaScript | 📅 2019-06-12: Monitor the health of a hyperdrive or dat, including peer count and peer mirror percentages.
 * [rtc-signaller](https://github.com/rtc-io/rtc-signaller) ⭐ 38 | 🐛 3 | 🌐 JavaScript | 📅 2016-01-05: transport agnostic signalling for WebRTC
+* [hyperhealth](https://github.com/karissa/hyperhealth) ⭐ 38 | 🐛 2 | 🌐 JavaScript | 📅 2019-06-12: Monitor the health of a hyperdrive or dat, including peer count and peer mirror percentages.
 * [peer-info](https://github.com/diasdavid/js-peer-info) ⚠️ Archived: IPFS peer abstraction
 * [torrent-blob-store](https://github.com/mafintosh/torrent-blob-store) ⭐ 36 | 🐛 0 | 🌐 JavaScript | 📅 2015-12-15: read-only BitTorrent backed streaming blob store
 * [hypername](https://github.com/mafintosh/hypername) ⭐ 36 | 🐛 1 | 🌐 JavaScript | 📅 2016-11-02: Distributed name server
@@ -119,8 +119,8 @@
 * [libp2p-railing](https://github.com/diasdavid/js-libp2p-railing) ⚠️ Archived: railing of a Node through a bootstrap peer list
 * [torrent-piece](https://github.com/feross/torrent-piece) ⭐ 28 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-20: torrent piece abstraction
 * [normcore](https://github.com/yoshuawuyts/normcore) ⭐ 28 | 🐛 1 | 🌐 JavaScript | 📅 2016-12-20: No-config distributed streams using hypercore
-* [hyperdrive-archive-stream](https://github.com/karissa/hyperdrive-archive-swarm) ⭐ 26 | 🐛 2 | 🌐 JavaScript | 📅 2016-11-28: Join the p2p swarm for a given hyperdrive archive.
 * [k-rpc-socket](https://github.com/mafintosh/k-rpc-socket) ⭐ 25 | 🐛 3 | 🌐 JavaScript | 📅 2023-02-01: Low level implementation of the k-rpc network layer that the BitTorrent DHT uses
+* [hyperdrive-archive-stream](https://github.com/karissa/hyperdrive-archive-swarm) ⭐ 25 | 🐛 2 | 🌐 JavaScript | 📅 2016-11-28: Join the p2p swarm for a given hyperdrive archive.
 * [peerbot](https://github.com/moose-team/peerbot) ⚠️ Archived: message seeding utility for friends
 * [hypercore-dag](https://github.com/emilbayes/hypercore-dag) ⭐ 23 | 🐛 0 | 🌐 JavaScript | 📅 2016-10-11: DAGs on top of hypercore, allowing verified random-access to graph nodes
 * [ipfs-data-importing](https://github.com/ipfs/js-ipfs-data-importing) ⚠️ Archived: JavaScript implementation of the layout and chunking mechanisms used by IPFS
@@ -185,28 +185,28 @@
 
 ## Libraries
 
-* [ipfs](https://github.com/ipfs/ipfs) ⭐ 23,055 | 🐛 8 | 📅 2025-05-01: distributed file system
-* [coturn](https://github.com/coturn/coturn) ⭐ 14,608 | 🐛 317 | 🌐 C | 📅 2026-11-30: next evolution of the rfc5766-turn-server project
+* [ipfs](https://github.com/ipfs/ipfs) ⭐ 23,053 | 🐛 8 | 📅 2025-05-01: distributed file system
+* [coturn](https://github.com/coturn/coturn) ⭐ 14,609 | 🐛 318 | 🌐 C | 📅 2026-11-30: next evolution of the rfc5766-turn-server project
 * [peerjs](https://github.com/peers/peerjs) ⭐ 13,528 | 🐛 206 | 🌐 TypeScript | 📅 2026-02-27: simple peer-to-peer with WebRTC
-* [dat](https://github.com/datproject/dat) ⭐ 8,215 | 🐛 106 | 🌐 JavaScript | 📅 2023-05-07: Sync data across the distributed web
-* [SimpleWebRTC](https://github.com/andyet/SimpleWebRTC) ⭐ 4,679 | 🐛 208 | 🌐 JavaScript | 📅 2022-08-14: browser JS library
+* [dat](https://github.com/datproject/dat) ⭐ 8,214 | 🐛 106 | 🌐 JavaScript | 📅 2023-05-07: Sync data across the distributed web
+* [SimpleWebRTC](https://github.com/andyet/SimpleWebRTC) ⭐ 4,678 | 🐛 208 | 🌐 JavaScript | 📅 2022-08-14: browser JS library
 * [btfs](https://github.com/johang/btfs) ⭐ 3,977 | 🐛 18 | 🌐 C++ | 📅 2026-09-13: bittorrent filesystem based on FUSE (C++)
-* [libdatachannel](https://github.com/paullouisageneau/libdatachannel) ⭐ 2,802 | 🐛 162 | 🌐 C++ | 📅 2026-11-29: WebRTC DataChannels standalone implementation (C++)
-* [signalmaster](https://github.com/andyet/signalmaster) ⭐ 1,296 | 🐛 55 | 🌐 JavaScript | 📅 2020-11-16: signaling server for [SimpleWebRTC](https://github.com/HenrikJoreteg/SimpleWebRTC) ⭐ 4,679 | 🐛 208 | 🌐 JavaScript | 📅 2022-08-14
-* [ipfs specs](https://github.com/ipfs/specs) ⭐ 1,244 | 🐛 92 | 🌐 HTML | 📅 2026-11-20: specs for IPFS
+* [libdatachannel](https://github.com/paullouisageneau/libdatachannel) ⭐ 2,802 | 🐛 162 | 🌐 C++ | 📅 2026-12-02: WebRTC DataChannels standalone implementation (C++)
+* [signalmaster](https://github.com/andyet/signalmaster) ⭐ 1,296 | 🐛 55 | 🌐 JavaScript | 📅 2020-11-16: signaling server for [SimpleWebRTC](https://github.com/HenrikJoreteg/SimpleWebRTC) ⭐ 4,678 | 🐛 208 | 🌐 JavaScript | 📅 2022-08-14
+* [ipfs specs](https://github.com/ipfs/specs) ⭐ 1,243 | 🐛 92 | 🌐 HTML | 📅 2026-11-20: specs for IPFS
 * [planktos](https://github.com/xuset/planktos) ⭐ 536 | 🐛 35 | 🌐 JavaScript | 📅 2020-05-10: Serving websites over bittorrent
 * [rfc5766-turn-server](https://github.com/coturn/rfc5766-turn-server/) ⭐ 527 | 🐛 0 | 🌐 C | 📅 2015-10-19
 * [ipget](https://github.com/noffle/ipget) ⚠️ Archived: wget for IPFS
 * [p2p](https://github.com/js-platform/p2p) ⭐ 315 | 🐛 11 | 🌐 JavaScript | 📅 2016-01-25: browser JS library
 * [p2p-graph](https://github.com/feross/p2p-graph) ⭐ 285 | 🐛 6 | 🌐 JavaScript | 📅 2021-03-30: Real-time P2P network visualization with D3
 * [Netflux](https://github.com/coast-team/netflux) ⭐ 217 | 🐛 5 | 🌐 TypeScript | 📅 2026-07-14: full mesh network of clients and/or servers.
-* [libwebrtc](https://github.com/js-platform/libwebrtc) ⭐ 57 | 🐛 6 | 🌐 C++ | 📅 2015-11-14: companion to [wrtc](https://github.com/js-platform/node-webrtc) ⭐ 2,801 | 🐛 111 | 🌐 C++ | 📅 2026-03-26
+* [libwebrtc](https://github.com/js-platform/libwebrtc) ⭐ 57 | 🐛 6 | 🌐 C++ | 📅 2015-11-14: companion to [wrtc](https://github.com/js-platform/node-webrtc) ⭐ 2,799 | 🐛 111 | 🌐 C++ | 📅 2026-03-26
 * [go-peerstream](https://github.com/jbenet/go-peerstream) ⭐ 57 | 🐛 6 | 🌐 Go | 📅 2017-09-20: P2P multi-multiplexing in Go
 * [swarmbot](https://github.com/substack/swarmbot): mirroring for a p2p mesh of swarmlogs
 
 ## Apps
 
-* [webtorrent-app](https://github.com/feross/webtorrent-app) ⭐ 10,157 | 🐛 82 | 🌐 JavaScript | 📅 2026-12-01: WebTorrent, the streaming torrent client. For OS X, Windows, and Linux.
+* [webtorrent-app](https://github.com/feross/webtorrent-app) ⭐ 10,156 | 🐛 82 | 🌐 JavaScript | 📅 2026-12-02: WebTorrent, the streaming torrent client. For OS X, Windows, and Linux.
 * [beaker](https://github.com/pfraze/beaker) ⚠️ Archived: Decentralization tech in a browser built with electron.
 * [patchwork](https://github.com/ssbc/patchwork) ⚠️ Archived: p2p secure messaging
 * [friends](https://github.com/moose-team/friends) ⚠️ Archived: P2P chat
@@ -225,7 +225,7 @@
 
 ## Experiments
 
-* [GitTorrent](https://github.com/cjb/GitTorrent) ⭐ 4,760 | 🐛 48 | 🌐 JavaScript | 📅 2020-07-29: A decentralization of Github using BitTorrent and Bitcoin
+* [GitTorrent](https://github.com/cjb/GitTorrent) ⭐ 4,759 | 🐛 48 | 🌐 JavaScript | 📅 2020-07-29: A decentralization of Github using BitTorrent and Bitcoin
 * [webrtc-ips](https://github.com/diafygi/webrtc-ips) ⭐ 3,460 | 🐛 30 | 🌐 HTML | 📅 2023-12-27: Stun IP address requests for WebRTC
 * [web2web](https://github.com/elendirx/web2web) ⭐ 2,237 | 🐛 3 | 🌐 HTML | 📅 2023-10-10: P2P web powered by torrents and blockchain.
 * [torrent-log](https://github.com/substack/torrent-log): message feed over bittorrent
@@ -292,4 +292,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
